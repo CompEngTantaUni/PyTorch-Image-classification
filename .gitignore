@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+flowers_env/
+pytorch/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+datasets/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# VS Code
+.vscode/
+
+# Dataset
+data/
+
+
